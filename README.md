@@ -1,6 +1,6 @@
 # VRNG
 
-A lightweight random number generator for Windows.
+A lightweight random number generator.
 
 VRNG displays a small always-on-top window that allows you
 to generate random results against configurable probabilities.
@@ -47,7 +47,7 @@ Example `config.json`:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/vrng.git
+git clone https://github.com/VicoJurik/vrng.git
 cd vrng
 ```
 
