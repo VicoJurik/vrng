@@ -34,13 +34,9 @@ def load_config() -> AppConfig:
         with config_path.open("r", encoding="utf-8") as file:
             data = json.load(file)
     except FileNotFoundError as error:
-        raise RuntimeError(
-            f"Configuration file not found: {config_path}"
-        ) from error
+        raise RuntimeError(f"Configuration file not found: {config_path}") from error
     except json.JSONDecodeError as error:
-        raise RuntimeError(
-            f"Invalid JSON configuration: {config_path}"
-        ) from error
+        raise RuntimeError(f"Invalid JSON configuration: {config_path}") from error
 
     try:
         buttons = data["buttons"]
@@ -95,10 +91,6 @@ def load_config() -> AppConfig:
         )
 
     except (KeyError, TypeError) as error:
-        raise RuntimeError(
-            f"Invalid configuration structure: {config_path}"
-        ) from error
+        raise RuntimeError(f"Invalid configuration structure: {config_path}") from error
     except ValueError as error:
-        raise RuntimeError(
-            f"Invalid configuration values: {error}"
-        ) from error
+        raise RuntimeError(f"Invalid configuration values: {error}") from error

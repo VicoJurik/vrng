@@ -35,9 +35,7 @@ class Application:
             button = tk.Button(
                 self.buttons_frame,
                 text=f"{value}%",
-                command=lambda threshold=value: self._handle_click(
-                    threshold
-                ),
+                command=lambda threshold=value: self._handle_click(threshold),
             )
             button.pack(side=tk.LEFT, padx=2, pady=4)
 
@@ -61,11 +59,7 @@ class Application:
 
         self.result_label.configure(
             text=f"{'YES' if success else 'NO'} ({draw} / {threshold}%)",
-            background=(
-                self.config.color_yes
-                if success
-                else self.config.color_no
-            ),
+            background=(self.config.color_yes if success else self.config.color_no),
         )
 
     def run(self) -> None:
